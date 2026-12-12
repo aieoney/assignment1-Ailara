@@ -34,4 +34,6 @@ Open a terminal in the `src` folder and run:
 javac *.java
 java Main
 
-##D. Screenshots
+## D. Screenshots
+
+![Program output](docs/screenshots/program-output.png)
